@@ -15,17 +15,18 @@ No UI framework, no animation library — just hand-written components.
 - Dark theme by default with a light-theme toggle (persisted in `localStorage`)
 - Responsive, keyboard-navigable, `prefers-reduced-motion` respected
 
-## Run locally
+## Run on Windows
 
-Requires Node.js 18+.
+Install **Node.js 20.9 or newer** (the Windows x64 LTS installer from [nodejs.org](https://nodejs.org/en/download/)). Node's installer includes npm. After installing, open a new PowerShell window and check `node --version`.
 
-```bash
-cd portfolio
+Extract the ZIP and open PowerShell in the folder containing `package.json`. Run:
+
+```powershell
 npm install
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000).
+Open `http://localhost:3000`. Keep PowerShell open while using the site; press Ctrl+C to stop it. The first run needs internet access to download project packages.
 
 ## Checks
 
